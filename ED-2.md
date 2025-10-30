@@ -49,3 +49,4 @@
 | 7 | Leakage problem | Moisture sensor | Visual sensor | Weight variation check | Pressure drop detection |
 
 # Activity 2 - Function Tree (Paste Image Below)
+![WhatsApp Image 2025-10-30 at 14 56 18_3a94de62](https://github.com/user-attachments/assets/5f2c0503-5a11-4d30-a451-b529e760c004)
