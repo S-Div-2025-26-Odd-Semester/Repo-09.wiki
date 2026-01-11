@@ -62,8 +62,6 @@
 ![WhatsApp Image 2025-10-21 at 20 07 35_a819fb14](https://github.com/user-attachments/assets/e90fb9c0-aac3-4216-838d-db4228512c11)
 
 
-![WhatsApp Image 2025-10-15 at 15 07 32_0d871d71](https://github.com/user-attachments/assets/f15315ae-7175-45b9-bdb7-9febe2d79138)
-
 
 ![WhatsApp Image 2025-10-15 at 15 07 33_d3bd619b](https://github.com/user-attachments/assets/bd2e8655-6b57-4126-af57-41fcc2dabf57)
 
